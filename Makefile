@@ -1,5 +1,8 @@
 .PHONY: up ci cold test measure touch-leaf touch-shared touch-broad
 
+# This native-only demo must not load the developer's Kubernetes contexts.
+export KUBECONFIG := /dev/null
+
 # Run everything with file watching. Exit with Ctrl+C; that stops every service.
 up:
 	tilt up
