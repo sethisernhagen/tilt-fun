@@ -1,0 +1,7 @@
+{
+  "gateway": 8080,
+  "orders": 8081,
+  "payments": 8082,
+  "inventory": 8083,
+  "web": 5173
+}
